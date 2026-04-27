@@ -1,0 +1,14 @@
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\bin\Debug\net8.0\OrderFlow.ConsoleClient.exe
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\bin\Debug\net8.0\OrderFlow.ConsoleClient.deps.json
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\bin\Debug\net8.0\OrderFlow.ConsoleClient.runtimeconfig.json
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\bin\Debug\net8.0\OrderFlow.ConsoleClient.dll
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\bin\Debug\net8.0\OrderFlow.ConsoleClient.pdb
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\OrderFlow.ConsoleClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\OrderFlow.ConsoleClient.AssemblyInfoInputs.cache
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\OrderFlow.ConsoleClient.AssemblyInfo.cs
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\OrderFlow.ConsoleClient.csproj.CoreCompileInputs.cache
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\OrderFlow.ConsoleClient.dll
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\refint\OrderFlow.ConsoleClient.dll
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\OrderFlow.ConsoleClient.pdb
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\OrderFlow.ConsoleClient.genruntimeconfig.cache
+C:\Users\BHARDMO\Documents\OrderFlow.ConsoleClient\obj\Debug\net8.0\ref\OrderFlow.ConsoleClient.dll
